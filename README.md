@@ -14,8 +14,8 @@ Unified directory: **[`z121245017-ai.github.io/novacraft-tools`](https://z121245
 
 | Extension | Purpose | Source & Live Site |
 | :--- | :--- | :--- |
-| **RedNote Guard** | Local-first ad-law compliance highlighter & word check | [GitHub](https://github.com/z121245017-ai/rednote-guard-extension) · [Pages](https://z121245017-ai.github.io/rednote-guard-extension/) |
-| **ChatVault** | Clean Markdown/PDF/JSON export for ChatGPT, DeepSeek & Claude | [GitHub](https://github.com/z121245017-ai/chatvault-extension) · [Pages](https://z121245017-ai.github.io/chatvault-extension/) |
+| **RedNote Guard** | Read-only pre-publish draft checker (`storage`-only, zero page access) | [GitHub](https://github.com/z121245017-ai/rednote-guard-extension) · [Pages](https://z121245017-ai.github.io/rednote-guard-extension/) |
+| **ChatVault** | DeepSeek-only Markdown/JSON export with scroll completeness check | [GitHub](https://github.com/z121245017-ai/chatvault-extension) · [Pages](https://z121245017-ai.github.io/chatvault-extension/) |
 | **TableSnap** | Unlimited-row Excel CSV & Markdown extraction for web tables | [GitHub](https://github.com/z121245017-ai/tablesnap-extension) · [Pages](https://z121245017-ai.github.io/tablesnap-extension/) |
 | **ClipScribe** | YouTube & Bilibili subtitle timeline + 1-click AI prompt copy | [GitHub](https://github.com/z121245017-ai/clipscribe-extension) · [Pages](https://z121245017-ai.github.io/clipscribe-extension/) |
 | **BlurShield** | Pre-screenshot regex PII redaction & click-to-blur privacy guard | [GitHub](https://github.com/z121245017-ai/blurshield-extension) · [Pages](https://z121245017-ai.github.io/blurshield-extension/) |
