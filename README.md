@@ -1,27 +1,63 @@
-# NovaCraft Studio (`z121245017-ai`)
+# NovaCraft Studio (`@z121245017-ai`)
 
-Building **local-first browser utilities**, **x402 pay-per-call MCP Web3 security tools**, and **post-quantum / DeFi engineering prototypes** (MIT open source).
+Independent software & security engineering studio building **offline-first DevSecOps CLI/MCP gates**, **deterministic financial calculators**, and **protocol engineering workbenches** (MIT open source).
+
+- **Developer Portal & Live `package.json` / Lockfile Supply-Chain Scanner**: **[https://z121245017-ai.github.io/](https://z121245017-ai.github.io/)**
+- **Glama Verified MCP Directory**: **[glama.ai/mcp/servers?query=z121245017-ai](https://glama.ai/mcp/servers?query=z121245017-ai)**
 
 ---
 
-### Web3 Security & x402 MCP Infrastructure
-- **[`novacraft-x402-api`](https://github.com/z121245017-ai/novacraft-x402-api)** — Streamable HTTP MCP server & REST API (`solidity_triage`, `token_risk_brief`, `video_storyboard`) settled per call in Base USDC via x402 (`/.well-known/x402.json`: [`novacraft-x402-api`](https://novacraft-x402-api-981337528602.us-central1.run.app/.well-known/x402.json)). Listed in [`TensorBlock/awesome-mcp-servers`](https://github.com/TensorBlock/awesome-mcp-servers).
-- **[`novacraft-mcp`](https://github.com/z121245017-ai/novacraft-mcp)** — Open-source stdio/HTTP MCP client wrapper for Claude Desktop, Cursor, and Antigravity.
-- **[`novacraft-motion`](https://github.com/z121245017-ai/novacraft-motion)** — Web3 launch trailers and product walkthrough studio ([Live Showcase](https://z121245017-ai.github.io/novacraft-motion/)).
+## Containerized MCP Servers & GitHub Actions (`@v1`)
 
-### Local-First Chrome Extensions (`NovaCraft Tools`)
-Unified directory: **[`z121245017-ai.github.io/novacraft-tools`](https://z121245017-ai.github.io/novacraft-tools/)**
+Zero-dependency Node.js Model Context Protocol (`stdio` / Streamable HTTP) servers with Docker images and reusable `@v1` CI pull-request gates:
 
-| Extension | Purpose | Source & Live Site |
+| Server | Engineering Scope | CI Gate | Links |
+| :--- | :--- | :--- | :--- |
+| **[`zerolock-mcp`](https://github.com/z121245017-ai/zerolock-mcp)** | PostgreSQL 14–17 & MySQL 8.0 DDL `ACCESS EXCLUSIVE` lock queue & table-rewrite auditor | `@v1` | [Repo](https://github.com/z121245017-ai/zerolock-mcp) · [Glama](https://glama.ai/mcp/servers/z121245017-ai/zerolock-mcp) |
+| **[`apishield-mcp`](https://github.com/z121245017-ai/apishield-mcp)** | OpenAPI 3.0/3.1, Swagger 2.0 & JSON payload breaking-change gate + RFC 8594 Sunset shims | `@v1` | [Repo](https://github.com/z121245017-ai/apishield-mcp) · [Glama](https://glama.ai/mcp/servers/z121245017-ai/apishield-mcp) |
+| **[`envguard-mcp`](https://github.com/z121245017-ai/envguard-mcp)** | 3-runtime `.env` parser divergence, `NEXT_PUBLIC_`/`VITE_` leak & Docker Compose drift gate | `@v1` | [Repo](https://github.com/z121245017-ai/envguard-mcp) · [Glama](https://glama.ai/mcp/servers/z121245017-ai/envguard-mcp) |
+| **[`certguard-mcp`](https://github.com/z121245017-ai/certguard-mcp)** | Offline X.509 PEM/CRT chain order, SPKI key/CSR parity & RFC 6125 wildcard SAN verifier | `@v1` | [Repo](https://github.com/z121245017-ai/certguard-mcp) · [Glama](https://glama.ai/mcp/servers/z121245017-ai/certguard-mcp) |
+| **[`cleanhar-mcp`](https://github.com/z121245017-ai/cleanhar-mcp)** | Correlation-preserving HMAC-SHA256 scrubber for HAR 1.2 captures, DevTools `curl` & JWTs | `@v1` | [Repo](https://github.com/z121245017-ai/cleanhar-mcp) · [Glama](https://glama.ai/mcp/servers/z121245017-ai/cleanhar-mcp) |
+| **[`clausediff-mcp`](https://github.com/z121245017-ai/clausediff-mcp)** | Myers `O(ND)` contract/SLA redliner, `.docx` tracked-deletion reader & Unicode spoof scanner | `@v1` | [Repo](https://github.com/z121245017-ai/clausediff-mcp) · [Glama](https://glama.ai/mcp/servers/z121245017-ai/clausediff-mcp) |
+| **[`tokendiet-mcp`](https://github.com/z121245017-ai/tokendiet-mcp)** | MCP JSON Schema token weight profiler, 9-LLM cache-cliff simulator & `AGENTS.md` budget gate | `@v1` | [Repo](https://github.com/z121245017-ai/tokendiet-mcp) · [Glama](https://glama.ai/mcp/servers/z121245017-ai/tokendiet-mcp) |
+| **[`subcraft-mcp`](https://github.com/z121245017-ai/subcraft-mcp)** | 9:16/16:9 caption reflow, NLE timecode overlap healing, bilingual FCPXML 1.9 & CPS linter | `@v1` | [Repo](https://github.com/z121245017-ai/subcraft-mcp) · [Glama](https://glama.ai/mcp/servers/z121245017-ai/subcraft-mcp) |
+| **[`postman-escape-mcp`](https://github.com/z121245017-ai/postman-escape-mcp)** | Postman v2.1 & HAR migrator to Git-native Bruno (`.bru`) and Hurl (`.hurl`) + secret gate | `@v1` | [Repo](https://github.com/z121245017-ai/postman-escape-mcp) · [Glama](https://glama.ai/mcp/servers/z121245017-ai/postman-escape-mcp) |
+| **[`qnx-kev-mcp-inspector`](https://github.com/z121245017-ai/qnx-kev-mcp-inspector)** | Deterministic QNX Neutrino SDP 8.0 `.kev` IPC deadlock, priority inversion & WCET auditor | CLI / Docker | [Repo](https://github.com/z121245017-ai/qnx-kev-mcp-inspector) · [Glama](https://glama.ai/mcp/servers/z121245017-ai/qnx-kev-mcp-inspector) |
+| **[`cardspecter`](https://github.com/z121245017-ai/cardspecter)** | IBM `CP037` EBCDIC / `COMP-3` COBOL Copybook byte-layout compiler & Hollerith 80-col reader | CLI / Docker | [Repo](https://github.com/z121245017-ai/cardspecter) · [Glama](https://glama.ai/mcp/servers/z121245017-ai/cardspecter) |
+| **[`novacraft-mcp`](https://github.com/z121245017-ai/novacraft-mcp)** | Stdio & CLI MCP client bridge for Claude Desktop, Cursor, and IDE agents | CLI / Docker | [Repo](https://github.com/z121245017-ai/novacraft-mcp) · [Glama](https://glama.ai/mcp/servers/z121245017-ai/novacraft-mcp) |
+| **[`novacraft-x402-api`](https://github.com/z121245017-ai/novacraft-x402-api)** | Streamable HTTP `/mcp` (`2025-06-18`) & `x402` Base/Celo `USDC` security endpoints | Cloud Run | [Repo](https://github.com/z121245017-ai/novacraft-x402-api) · [Glama](https://glama.ai/mcp/servers/z121245017-ai/novacraft-x402-api) |
+
+---
+
+## Interactive Web Workbenches & Financial Calculators
+
+| Workbench | Focus | Live App & Source |
 | :--- | :--- | :--- |
-| **RedNote Guard** | Read-only pre-publish draft checker (`storage`-only, zero page access) | [GitHub](https://github.com/z121245017-ai/rednote-guard-extension) · [Pages](https://z121245017-ai.github.io/rednote-guard-extension/) |
-| **ChatVault** | DeepSeek-only Markdown/JSON export with scroll completeness check | [GitHub](https://github.com/z121245017-ai/chatvault-extension) · [Pages](https://z121245017-ai.github.io/chatvault-extension/) |
-| **TableSnap** | Unlimited-row Excel CSV & Markdown extraction for web tables | [GitHub](https://github.com/z121245017-ai/tablesnap-extension) · [Pages](https://z121245017-ai.github.io/tablesnap-extension/) |
-| **ClipScribe** | YouTube & Bilibili subtitle timeline + 1-click AI prompt copy | [GitHub](https://github.com/z121245017-ai/clipscribe-extension) · [Pages](https://z121245017-ai.github.io/clipscribe-extension/) |
-| **BlurShield** | Pre-screenshot regex PII redaction & click-to-blur privacy guard | [GitHub](https://github.com/z121245017-ai/blurshield-extension) · [Pages](https://z121245017-ai.github.io/blurshield-extension/) |
-| **NovaGuard x402** | DexScreener / BaseScan / `.sol` preflight inspector + x402 Pro | [GitHub](https://github.com/z121245017-ai/novaguard-x402-extension) · [Pages](https://z121245017-ai.github.io/novaguard-x402-extension/) |
+| **NovaCraft Portal & Supply-Chain Scanner** | In-browser `package.json` & lockfile `AGPL`/`SSPL`/`BUSL` + `postinstall` static auditor (`connect-src 'none'`) | [Live Portal](https://z121245017-ai.github.io/) · [Source](https://github.com/z121245017-ai/z121245017-ai.github.io) |
+| **房贷提前还贷与现金流精算 Pro** | Equal-installment vs equal-principal prepayment schedules, LPR reset & breakeven cashflow desk | [Alipay Web App](https://jqsnsdxyin.app.weavefox.cn) |
+| **CardSpecter Mainframe Studio** | Interactive IBM 029 keypunch, COBOL `REDEFINES` offset map & `COMP-3` forensic hex decoder | [Live Studio](https://z121245017-ai.github.io/cardspecter/) · [Source](https://github.com/z121245017-ai/cardspecter) |
+| **QNX `.kev` Kernel Trace Inspector** | Browser visualizer for QNX 8.0 `Send/Reply` wait-for cycles, priority starvation & ISR jitter | [Live Desk](https://z121245017-ai.github.io/qnx-kev-mcp-inspector/) · [Source](https://github.com/z121245017-ai/qnx-kev-mcp-inspector) |
+| **Signal Relay (`信号中继`)** | Seeded daily 60-second spatial routing & boolean logic-gate puzzle with deterministic solver | [Live App](https://z121245017-ai.github.io/signal-relay-daily/) · [Source](https://github.com/z121245017-ai/signal-relay-daily) |
+| **pm-AMM Risk Desk** | Paradigm Gaussian `pm-AMM` LVR decay, exact-quote slippage & multi-outcome coherence studio | [Live Desk](https://z121245017-ai.github.io/pm-amm-risk-desk/) · [Source](https://github.com/z121245017-ai/pm-amm-risk-desk) |
+| **VeilFactor ZK Invoice Desk** | Nullifier invoice double-pledge prevention, buyer concentration covenants & selective disclosure | [Live Desk](https://z121245017-ai.github.io/veilfactor/) · [Source](https://github.com/z121245017-ai/veilfactor) |
+| **Celo Corridor Agent** | Mento multi-currency stablecoin FX routing (`USDm`/`EURm`/`BRLm`) with `ERC-8004` guardrails | [Live Console](https://z121245017-ai.github.io/celo-corridor-agent/) · [Source](https://github.com/z121245017-ai/celo-corridor-agent) |
+| **CrossTape Desk** | ETF flow regime tracker, on-chain orderbook depth imbalance & TWAP execution risk desk | [Live Desk](https://z121245017-ai.github.io/crosstape-desk/) · [Source](https://github.com/z121245017-ai/crosstape-desk) |
+| **NovaCraft Chrome MV3 Suite** | 6 local-first browser extensions (`TableSnap`, `BlurShield`, `ChatVault`, `ClipScribe`, `RedNote Guard`, `NovaGuard`) | [Directory](https://z121245017-ai.github.io/novacraft-tools/) · [Source](https://github.com/z121245017-ai/novacraft-tools) |
 
-### Post-Quantum & DeFi Engineering Builds
-- **QoreChain Diana Testnet**: [`qoresplit`](https://github.com/z121245017-ai/qoresplit) ([Live](https://z121245017-ai.github.io/qoresplit/)) · [`qoredataroom`](https://github.com/z121245017-ai/qoredataroom) ([Live](https://z121245017-ai.github.io/qoredataroom/))
-- **Celo & Solana**: [`celo-corridor-agent`](https://github.com/z121245017-ai/celo-corridor-agent) (`ERC-8004 #10155`) · [`pulseodds-solana`](https://github.com/z121245017-ai/pulseodds-solana) ([Live](https://z121245017-ai.github.io/pulseodds-solana/))
-- **Security & DeFi Architecture**: [`cortensor-novatriage-minion`](https://github.com/z121245017-ai/cortensor-novatriage-minion) · [`crosstape-desk`](https://github.com/z121245017-ai/crosstape-desk) · [`veilfactor`](https://github.com/z121245017-ai/veilfactor) · [`omniguard-reactive`](https://github.com/z121245017-ai/omniguard-reactive) · [`aevumpay`](https://github.com/z121245017-ai/aevumpay)
+---
+
+## `x402` HTTP 402 Micropayment Gateway (`Base` & `Celo` `USDC`)
+
+Stateless pay-per-call REST & Streamable HTTP MCP endpoints settled on `eip155:8453` (Base) and `eip155:42220` (Celo) via [`novacraft-x402-api`](https://github.com/z121245017-ai/novacraft-x402-api):
+
+| Endpoint | Settlement | Capability |
+| :--- | :--- | :--- |
+| `GET /.well-known/x402.json` | Free | Machine-readable `x402Version: 2` service & pricing manifest |
+| `POST /mcp` (`tools/list`) | Free | Streamable HTTP JSON-RPC `2025-06-18` MCP tool schema discovery |
+| `POST /api/v1/solidity-triage` | `$0.05` USDC | Deterministic Solidity vulnerability triage & remediation plan |
+| `POST /api/v1/token-risk-brief` | `$0.02` USDC | DEX liquidity + GoPlus honeypot/tax token risk brief |
+| `POST /api/v1/video-storyboard` | `$0.03` USDC | 4-scene product walkthrough storyboard & audio cue spec |
+
+```bash
+curl -sS https://novacraft-x402-api-981337528602.us-central1.run.app/.well-known/x402.json
+```
