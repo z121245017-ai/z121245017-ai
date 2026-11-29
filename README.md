@@ -13,6 +13,7 @@ Zero-dependency Node.js Model Context Protocol (`stdio` / Streamable HTTP) serve
 
 | Server | Engineering Scope | CI Gate | Links |
 | :--- | :--- | :--- | :--- |
+| **[`qrvault-mcp`](https://github.com/z121245017-ai/qrvault-mcp)** | Permanent ISO/IEC 18004 QR compiler (`L`/`M`/`Q`/`H` Reed-Solomon, 300-DPI PNG/A4 SVG) & dynamic-QR ransom trap auditor | `@v1` | [Repo](https://github.com/z121245017-ai/qrvault-mcp) · [Glama](https://glama.ai/mcp/servers/z121245017-ai/qrvault-mcp) |
 | **[`lockshield-mcp`](https://github.com/z121245017-ai/lockshield-mcp)** | Multi-lockfile (`npm`/`pnpm`/`Cargo`/`Poetry`/`uv`) SPDX `AGPL`/`SSPL`/`BUSL` & CycloneDX 1.5 SBOM auditor | `@v1` | [Repo](https://github.com/z121245017-ai/lockshield-mcp) · [Glama](https://glama.ai/mcp/servers/z121245017-ai/lockshield-mcp) |
 | **[`seedmask-mcp`](https://github.com/z121245017-ai/seedmask-mcp)** | Deterministic HMAC-SHA256 SQL dump (`pg_dump`/`INSERT`), CSV & JSONL PII anonymizer (`Luhn`/`Mod11-2`) | `@v1` | [Repo](https://github.com/z121245017-ai/seedmask-mcp) · [Glama](https://glama.ai/mcp/servers/z121245017-ai/seedmask-mcp) |
 | **[`pdfvault-mcp`](https://github.com/z121245017-ai/pdfvault-mcp)** | Offline PDF fake-redaction detector, multi-`%%EOF` ghost revision scrubber & zero-text `%PDF-1.7` compiler | `@v1` | [Repo](https://github.com/z121245017-ai/pdfvault-mcp) · [Glama](https://glama.ai/mcp/servers/z121245017-ai/pdfvault-mcp) |
